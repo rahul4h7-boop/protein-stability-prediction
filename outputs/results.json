@@ -1,0 +1,102 @@
+{
+  "data": {
+    "n_train": 215731,
+    "n_val": 27328,
+    "n_test": 28172,
+    "proteins": {
+      "train": 239,
+      "val": 31,
+      "test": 28
+    }
+  },
+  "test": {
+    "Substitution average (wt\u2192mt lookup)": {
+      "spearman": 0.4601772703464001,
+      "pearson": 0.49587776186455657,
+      "rmse": 0.9202615122622166,
+      "per_protein_spearman_mean": 0.5122676383963185,
+      "per_protein_spearman_median": 0.5213488334305132,
+      "auprc_stabilizing": 0.08272930214006481,
+      "stabilizing_rate": 0.04181456765582848,
+      "top10_precision_per_protein": 0.15714285714285717
+    },
+    "ESM-2 zero-shot (log-odds)": {
+      "spearman": 0.15812934823020558,
+      "pearson": 0.25428643962962355,
+      "rmse": 1.0264994872944042,
+      "per_protein_spearman_mean": 0.26445226154887014,
+      "per_protein_spearman_median": 0.29066414017874487,
+      "auprc_stabilizing": 0.050204474272159474,
+      "stabilizing_rate": 0.04181456765582848,
+      "top10_precision_per_protein": 0.11071428571428572
+    },
+    "GB: biophysics only": {
+      "spearman": 0.45567129382032134,
+      "pearson": 0.48727556447544695,
+      "rmse": 0.9261092696260783,
+      "per_protein_spearman_mean": 0.5298768911996926,
+      "per_protein_spearman_median": 0.5421555375280231,
+      "auprc_stabilizing": 0.08046769748832208,
+      "stabilizing_rate": 0.04181456765582848,
+      "top10_precision_per_protein": 0.15357142857142855
+    },
+    "GB: biophysics + burial": {
+      "spearman": 0.49663878750082546,
+      "pearson": 0.5395946990356022,
+      "rmse": 0.8887848665434216,
+      "per_protein_spearman_mean": 0.5796378699100034,
+      "per_protein_spearman_median": 0.5950124087692008,
+      "auprc_stabilizing": 0.07515326865721506,
+      "stabilizing_rate": 0.04181456765582848,
+      "top10_precision_per_protein": 0.13214285714285715
+    },
+    "GB: ESM-2 only": {
+      "spearman": 0.5408143519049752,
+      "pearson": 0.5946565684041486,
+      "rmse": 0.8495742789079618,
+      "per_protein_spearman_mean": 0.5608074761600895,
+      "per_protein_spearman_median": 0.5710097233058389,
+      "auprc_stabilizing": 0.08283772617846094,
+      "stabilizing_rate": 0.04181456765582848,
+      "top10_precision_per_protein": 0.1642857142857143
+    },
+    "GB: all features": {
+      "spearman": 0.6148711181732289,
+      "pearson": 0.6573194214358073,
+      "rmse": 0.7965247136186999,
+      "per_protein_spearman_mean": 0.6589306014273966,
+      "per_protein_spearman_median": 0.6798645414122413,
+      "auprc_stabilizing": 0.13799117021063295,
+      "stabilizing_rate": 0.04181456765582848,
+      "top10_precision_per_protein": 0.23571428571428574
+    },
+    "Ridge: all features": {
+      "spearman": 0.5738538466204038,
+      "pearson": 0.6203575606244391,
+      "rmse": 0.8282827665094916,
+      "per_protein_spearman_mean": 0.618749773205784,
+      "per_protein_spearman_median": 0.6210486994195595,
+      "auprc_stabilizing": 0.08554814001695991,
+      "stabilizing_rate": 0.04181456765582848,
+      "top10_precision_per_protein": 0.14285714285714285
+    }
+  },
+  "leakage": {
+    "Site-average lookup (memorisation)": {
+      "random_split": 0.7366355414251501,
+      "protein_split": NaN
+    },
+    "GB: all features": {
+      "random_split": 0.8824231107062324,
+      "protein_split": 0.6160680668333913
+    }
+  },
+  "group_ablation_spearman_drop": {
+    "biophys": 0.03371740855253802,
+    "struct": -0.003687139000874251,
+    "esm_zero": 0.002468190068900422,
+    "esm_site": 0.00498031943667232,
+    "esm_emb": 0.029516202288534243
+  },
+  "runtime_seconds": 1549.2
+}
